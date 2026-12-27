@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ol,
+ul {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  width: 1120px;
+  margin: 0 auto;
+}
+
+/* ====== NavBar Start Here ========= */
+header {
+  background: rgb(71, 41, 33);
+  border-bottom: 2px dashed #847571;
+  border-width: 2px;
+}
+nav {
+  padding: 30px 0;
+}
+.nav_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav_menu ul {
+  display: flex;
+  gap: 72px;
+}
+.nav_menu ul li a {
+  color: #ffffff;
+  font-family: "Pacifico", cursive;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 120%;
+  transition: all linear 0.3s;
+}
+.nav_menu ul li a:hover {
+  color: #ddb66f;
+}
+/* ====== NavBar End Here ========= */
+/* ====== Hero Start Here ========= */
+#hero {
+  padding-top: 51px;
+  background: linear-gradient(to bottom, rgb(71, 41, 33), rgb(47, 26, 22));
+}
+.hero_wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 75px;
+  margin-bottom: 81px;
+}
+.hero_content {
+  padding-top: 94px;
+}
+.hero_content span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: auto;
+  color: #ddb66f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.hero_content h1 {
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 120%;
+  font-family: "Pacifico", cursive;
+  padding: 12px 0;
+  color: #ffffff;
+  margin-bottom: 20px;
+  position: relative;
+}
+.hero_content h1::after {
+  content: url(../images/hero_heading_vector.png);
+  position: absolute;
+  bottom: -35px;
+  right: 20px;
+}
+.hero_content p {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 48px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: auto;
+  color: #ffffff;
+}
+.hero_content a {
+  padding: 15px 25px;
+  background: #ddb66f;
+  border-radius: 20px;
+  color: #2e2624;
+  font-size: 16px;
+  line-height: auto;
+  font-weight: 500;
+  border: 1px solid #ddb66f;
+  transition: all linear 0.3s;
+}
+.hero_content a:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+/* ======Hero Bottom ====== */
+#hero_bottom {
+  background-color: #492d26;
+  height: auto;
+  padding: 50px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 150px;
+  border-top-right-radius: 150px;
+}
+.hb_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hb_content a {
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+  font-weight: 500;
+  line-height: auto;
+  padding: 16px 28px;
+  background: #2b1712;
+  border-radius: 30px;
+}
+.hb_content p {
+  margin-top: 30px;
+  width: 419px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  line-height: auto;
+  color: #ffffff;
+}
+.hb_products {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+.hb_product {
+  text-align: center;
+}
+.hb_product h3 {
+  font-family: "Pacifico", cursive;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 120%;
+  color: #ffffff;
+}
+/* ====== Hero End Here ========= */
+#history {
+  padding: 50px 0;
+}
+.h_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 107px;
+}
+.h_img {
+  width: 50%;
+}
+.h_content {
+  width: 50%;
+}
+.h_content h2 {
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 120%;
+  font-family: "Pacifico", cursive;
+  color: #2e2624;
+}
+.h_content p {
+  font-family: "Poppins", sans-serif;
+  color: #5b4c48;
+  font-weight: 400;
+  line-height: auto;
+  font-size: 16px;
+  margin-top: 24px;
+}
+.step_content{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.maindiv{
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  background: #492d26;
+  border: 2px dashed #847571;
+  position: relative;
+}
+/* ====== Google Font Family ========
+  font-family: "Pacifico", cursive;
+  font-family: "Poppins", sans-serif; 
+  */
