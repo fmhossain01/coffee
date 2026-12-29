@@ -195,12 +195,53 @@ nav {
   justify-content: center;
 }
 .maindiv{
-  width: 700px;
-  height: 700px;
+  width: 650px;
+  height: 650px;
   border-radius: 50%;
   background: #492d26;
   border: 2px dashed #847571;
   position: relative;
+}
+.div{
+  position: absolute;
+  height: 250px;
+  width: 260px;
+  background: #65463E;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.one{
+  left: -25%;
+  top: 30%;
+  position: relative;
+}
+.one span{
+  position: absolute;
+  top: -20px;
+  left: 0;
+  height: 85px;
+  width: 85px;
+  border-radius: 50%;
+  background: #DDB66F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 10px solid #492d26;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 180%;
+  color: #492D26;
+
+}
+.two{
+  left: 30%;
+  bottom: 0;
+}
+.three{
+  right: 0;
+  top: 50%;
 }
 /* ====== Google Font Family ========
   font-family: "Pacifico", cursive;
